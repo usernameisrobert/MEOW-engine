@@ -188,3 +188,4 @@ Use retained batches to record static geometry (like tilemaps or backgrounds) on
 * [x] Retained draw batches & dirty-buffer GPU diff uploads
 * [ ] Software / WebGL 3D projection & mesh rendering pipeline
 * [ ] Full compilation tools for desktop PCs.
+* [ ] MEOW editor, a GUI based tool for making and testing MEOW engine games, similar to pico-8.
